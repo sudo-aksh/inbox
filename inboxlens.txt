@@ -1,0 +1,1183 @@
+InboxLensAI PRODUCT CONCEPT & COMPLETE HACKATHON PROJECT DOCUMENT
+Tagline: Never Miss What Matters. Positioning: An AI-powered unified
+email management and email intelligence platform. Core promise: One
+Inbox. Every Account. Smarter Communication.
+
+====================================================================== 1.
+EXECUTIVE SUMMARY
+======================================================================
+
+InboxLensAI is an intelligent email management platform designed to help
+individuals and professionals handle large volumes of email without
+being overwhelmed by their inboxes.
+
+Email is still one of the most important channels for formal
+communication in workplaces. Employees use it to receive instructions,
+approvals, meeting requests, project updates, customer messages,
+documents, deadlines, and important decisions. However, these messages
+often arrive alongside newsletters, notifications, routine updates,
+promotional messages, and low-priority conversations.
+
+When a person receives hundreds or even thousands of emails, manually
+opening and reviewing every message becomes time-consuming. Important
+requests can get buried, deadlines can be missed, replies can be
+delayed, and people can spend a significant part of their day simply
+managing email.
+
+InboxLensAI aims to solve this problem by understanding the meaning and
+context of incoming emails, identifying what deserves attention,
+explaining why it matters, and helping users take action.
+
+It is not intended to be just another email provider or a simple email
+summarizer. It is a unified email workspace that works with users’
+existing email accounts. Users can connect supported accounts such as
+Gmail and Outlook, then read, organize, reply to, forward, and send
+emails from inside InboxLensAI.
+
+The user does not need to keep switching between different email
+websites for everyday email management. Incoming messages and replies
+can be managed in InboxLensAI, while messages are still sent and
+received through the user’s connected email accounts.
+
+InboxLensAI is designed around three core pillars:
+
+1.  UNDERSTAND - Understand the content, meaning, intent, and context of
+    email conversations.
+2.  PRIORITIZE - Identify urgency, importance, deadlines, and actions
+    that need attention.
+3.  ASSIST - Help users summarize, draft, reply, follow up, and manage
+    email activity while keeping the user in control.
+
+======================================================================
+2. THE PROBLEM
+======================================================================
+
+Modern professionals receive emails from many different sources: -
+Managers and team leaders - Colleagues and team members - Clients and
+customers - Vendors and external partners - Human resources and
+administration - Project management teams - Automated systems and
+services - Newsletters and promotional senders
+
+Not every email has the same importance. A routine newsletter should not
+receive the same attention as a security incident, an urgent client
+request, a project approval, or a deadline that is approaching.
+
+Traditional inboxes generally present messages in chronological order.
+The newest message appears near the top, but the newest message is not
+necessarily the most important one.
+
+This creates several problems:
+
+A. INFORMATION OVERLOAD Users may have to review a very large number of
+messages to find the few that actually require their attention.
+
+B. IMPORTANT EMAILS GET BURIED Critical instructions, approvals, client
+issues, and deadline-related messages can get lost among routine
+communication.
+
+C. MISSED DEADLINES A deadline may be mentioned in the middle of a long
+email or conversation. Users may overlook it if they do not read the
+entire message carefully.
+
+D. DELAYED RESPONSES People may forget to reply to an email, especially
+when a response is required from another person or when several
+conversations are active.
+
+E. REPETITIVE EMAIL WORK Writing similar replies, acknowledging
+requests, forwarding information, and preparing routine messages takes
+time.
+
+F. CONTEXT SWITCHING Users who manage multiple email accounts may
+repeatedly switch between different providers and interfaces.
+
+G. LONG CONVERSATIONS ARE DIFFICULT TO FOLLOW Important decisions,
+unresolved questions, and promised actions can be spread across many
+messages in a single thread.
+
+H. UNCLEAR PRIORITIES A traditional inbox does not always explain which
+messages need immediate attention, which can wait, and which do not
+require action.
+
+======================================================================
+3. THE SOLUTION
+======================================================================
+
+InboxLensAI acts as an intelligent layer over a user’s connected email
+accounts.
+
+It does not require users to abandon their existing email addresses.
+Instead, users connect supported email accounts and manage their
+communication through one central workspace.
+
+InboxLensAI can:
+
+-   Bring emails from connected accounts into one unified inbox.
+-   Analyze the content and context of incoming emails.
+-   Identify the purpose and intent of each message.
+-   Estimate the importance and urgency of each email.
+-   Detect deadlines, dates, meetings, and requested actions.
+-   Summarize long emails and conversation threads.
+-   Explain why a message deserves attention.
+-   Identify messages that require a reply or another action.
+-   Prepare contextual reply drafts.
+-   Help compose new emails.
+-   Support forwarding and other email-management actions.
+-   Track pending replies and follow-ups.
+-   Show a daily briefing of important email activity.
+-   Help users search across connected accounts.
+-   Return incoming replies to the InboxLensworkspace.
+
+The platform should not simply label an email as important. It should
+help the user understand what happened, why it matters, and what should
+happen next.
+
+======================================================================
+4. PRODUCT VISION AND POSITIONING
+======================================================================
+
+Product name: InboxLensAI
+
+Tagline: Never Miss What Matters.
+
+Primary positioning: An AI-powered unified email management and
+intelligence platform.
+
+Short description: InboxLensAI brings multiple email accounts into one
+workspace and uses artificial intelligence to understand, prioritize,
+summarize, and help manage email communication.
+
+Core promise: One Inbox. Every Account. Smarter Communication.
+
+What InboxLensAI is: - A unified email workspace. - An AI-powered email
+intelligence assistant. - A priority-based inbox experience. - A
+communication and follow-up assistant. - A central place to manage
+supported email accounts.
+
+What InboxLensAI is not: - It is not a replacement email address or a
+new email provider. - It is not only a summarization tool. - It should
+not silently send important messages without user permission. - It
+should not assume that every email from a senior person is important. -
+It should not promise that users will never need to read an email.
+
+The goal is to reduce unnecessary email work and help users focus on
+messages that require their attention, decisions, or action.
+
+======================================================================
+5. TARGET USERS
+======================================================================
+
+A. CORPORATE EMPLOYEES Employees who receive regular instructions,
+meeting requests, project updates, approvals, and internal
+communication.
+
+B. MANAGERS AND TEAM LEADERS People who need to monitor team
+communication, make decisions, respond to requests, and track pending
+work.
+
+C. EXECUTIVES Professionals who receive high volumes of communication
+and need to identify critical matters quickly.
+
+D. FOUNDERS AND BUSINESS OWNERS People who manage clients, partners,
+employees, vendors, and business operations through email.
+
+E. CUSTOMER-SUPPORT AND OPERATIONS TEAMS Teams that receive requests,
+complaints, escalations, and service-related messages that may require
+timely action.
+
+F. FREELANCERS AND CONSULTANTS People who manage multiple clients and
+need to keep track of conversations, deliverables, and deadlines.
+
+G. STUDENTS AND INDIVIDUAL USERS Users who want a cleaner inbox, faster
+summaries, and better control over multiple email accounts.
+
+The initial product can focus on professionals and teams, while the
+underlying experience can also serve individual users.
+
+======================================================================
+6. HOW InboxLensAI WORKS - COMPLETE USER JOURNEY
+======================================================================
+
+STEP 1: USER OPENS InboxLensAI
+
+The user arrives at the InboxLensAI dashboard. The interface explains
+that they can connect their existing email accounts and manage them from
+one place.
+
+STEP 2: CONNECT EMAIL ACCOUNTS
+
+The user can choose from supported providers, for example: - Gmail /
+Google Workspace - Microsoft Outlook / Microsoft 365 - Other providers
+where supported account access is available
+
+The user selects a provider and authorizes the connection through the
+provider’s approved sign-in and permission process.
+
+InboxLensAI should clearly explain what access is being requested. A
+read-only connection can be offered as an initial permission level.
+Additional permissions may be requested when the user wants to create
+drafts, send messages, archive emails, or modify mailbox contents.
+
+STEP 3: EMAILS APPEAR IN THE UNIFIED INBOX
+
+Messages from connected accounts appear inside InboxLensAI.
+
+The user can identify which account each message came from. The platform
+should make it easy to filter by account, sender, date, category, or
+priority.
+
+STEP 4: AI ANALYZES EMAILS
+
+For each eligible email, InboxLensAI examines the message and available
+conversation context.
+
+It attempts to understand: - What is the email about? - Who sent it? -
+What does the sender want? - Is the user expected to respond? - Is there
+a deadline? - Is there a meeting or event? - Does the email contain an
+approval request? - Does it describe a problem or escalation? - Is there
+a promised action or pending item? - How does it relate to the user’s
+responsibilities? - Is it connected to an earlier conversation?
+
+STEP 5: EMAILS ARE PRIORITIZED
+
+The email is assigned an attention level such as: - Critical - High -
+Medium - Low
+
+The platform should explain the reasoning behind the priority rather
+than showing a label without context.
+
+STEP 6: USER REVIEWS THE IMPORTANT EMAILS
+
+The user can open an email to see: - Original email content -
+AI-generated summary - Priority and urgency - Why the email matters -
+Required action - Detected deadline - Suggested next step - Related
+conversation context
+
+STEP 7: USER TAKES ACTION
+
+Depending on the message, the user can: - Reply - Generate a reply
+draft - Edit a draft - Send a message - Forward an email - Archive a
+message - Delete a message - Mark a message as read or unread - Add or
+manage labels, where supported - Create a follow-up reminder - Open or
+download an attachment
+
+STEP 8: REPLIES RETURN TO InboxLensAI
+
+When someone replies to an email sent through a connected account, the
+reply is received by that original email provider and can appear in
+InboxLensAI through the connected account.
+
+InboxLensAI can associate the reply with its conversation, summarize the
+new information, and reassess whether the conversation requires action.
+
+The user can continue managing the conversation inside InboxLensAI
+without needing to open the provider’s website for routine tasks.
+
+======================================================================
+7. UNIFIED EMAIL MANAGEMENT
+======================================================================
+
+One of the most important parts of InboxLensAI is that it should work as
+a central workspace for multiple email accounts.
+
+POTENTIAL EMAIL PROVIDERS
+
+1.  Gmail and Google Workspace
+2.  Microsoft Outlook and Microsoft 365
+3.  Zoho Mail
+4.  Yahoo Mail
+5.  Fastmail
+6.  Apple Mail accounts, where supported through the relevant account
+    access mechanism
+7.  Proton Mail, subject to its supported access methods and
+    restrictions
+8.  Other services through compatible IMAP/SMTP access, where available
+
+IMPORTANT INTEGRATION NOTE
+
+These are potential integrations, not a claim that every provider is
+already connected or that every provider offers identical capabilities.
+Actual access depends on provider APIs, supported authorization methods,
+account type, security policies, and permissions.
+
+A practical initial release can focus on Gmail/Google Workspace and
+Outlook/Microsoft 365. Other providers can be added after validating
+their access methods and user demand.
+
+UNIFIED INBOX EXPERIENCE
+
+The user should be able to: - View messages from connected accounts in
+one place. - Identify the account associated with each message. - Filter
+messages by account. - Search across connected accounts. - Open and read
+original emails. - View conversation threads. - Reply and forward. -
+Compose new messages. - View and download attachments. - Archive or
+delete messages where authorized. - Mark messages as read or unread. -
+Track important conversations. - Receive new-message updates within
+InboxLensAI.
+
+The platform should clearly show which account will be used before a
+message is sent.
+
+======================================================================
+8. INTELLIGENT EMAIL ANALYSIS
+======================================================================
+
+InboxLensAI should understand more than individual keywords. It should
+consider the meaning and context of the message.
+
+A. EMAIL CONTENT What is the message communicating? Is it an
+instruction, question, complaint, approval request, update, invitation,
+or notification?
+
+B. INTENT What does the sender expect the recipient to do?
+
+Examples: - Reply with information. - Approve a request. - Review a
+document. - Attend a meeting. - Submit a report. - Resolve a problem. -
+Confirm a decision. - Provide feedback.
+
+C. URGENCY How soon does the matter need attention?
+
+D. DEADLINE Is a specific date or time mentioned? Is the deadline
+approaching or already overdue?
+
+E. BUSINESS IMPACT What could happen if the message is ignored or
+delayed?
+
+Examples: - A customer issue may remain unresolved. - A project approval
+may be delayed. - A delivery may be affected. - A security incident may
+become more serious. - A team may be blocked from continuing work.
+
+F. SENDER CONTEXT Who sent the message, and what is their relationship
+to the user?
+
+Sender context can help interpretation, but it should not dominate the
+decision. An urgent message from a junior colleague may be more
+important than a routine message from a senior executive.
+
+G. PERSONAL RELEVANCE Does the email relate to the user’s role,
+projects, responsibilities, teams, or active conversations?
+
+H. REQUIRED ACTION Does the message require the user to do something, or
+is it simply informational?
+
+I. THREAD CONTEXT What has already been discussed? What questions remain
+unanswered? Has someone promised to send something? Has a decision
+already been made?
+
+J. ATTACHMENTS Where supported, attachments may be identified and
+analyzed to help understand whether they contain a report, invoice,
+presentation, contract, or another relevant document. The platform
+should clearly indicate when an attachment could not be analyzed.
+
+======================================================================
+9. PRIORITY CLASSIFICATION
+======================================================================
+
+InboxLensAI can use four main priority levels.
+
+1.  CRITICAL
+
+Meaning: The message appears to require immediate attention because of a
+serious issue, urgent deadline, major business consequence, security
+concern, or time-sensitive decision.
+
+Examples: - A production system is down. - A serious customer escalation
+has arrived. - A security incident requires investigation. - An urgent
+approval is blocking a critical operation. - A deadline is imminent and
+the user’s action is essential.
+
+Expected interface: - Highly visible priority label. - Clear reason for
+urgency. - Required action displayed prominently. - Deadline shown if
+detected. - Suggested next step.
+
+2.  HIGH
+
+Meaning: The message is important and should be handled soon, but it may
+not require immediate interruption.
+
+Examples: - A project approval is requested. - A client needs a response
+today. - A manager requests a report by tomorrow. - A meeting requires
+preparation. - A decision is needed before the next project milestone.
+
+3.  MEDIUM
+
+Meaning: The message is relevant and may require attention, but it is
+not currently time-critical.
+
+Examples: - A routine project update. - A request for feedback with no
+immediate deadline. - A meeting invitation for a future date. - A
+colleague asks a non-urgent question.
+
+4.  LOW
+
+Meaning: The message is informational, routine, or unlikely to require
+immediate action.
+
+Examples: - Newsletters. - General announcements. - Promotional
+messages. - Routine automated notifications. - Informational updates
+with no requested action.
+
+IMPORTANT PRIORITY RULES
+
+-   Priority should not be determined by sender seniority alone.
+-   A message from a junior colleague can be Critical if it describes a
+    serious issue.
+-   A message from an executive can be Low if it is a routine
+    announcement.
+-   A deadline should be interpreted in context.
+-   The system should distinguish an actual deadline from a suggested
+    date or a date mentioned only as background information.
+-   Security-related messages may require special handling.
+-   The user should be able to correct a priority classification.
+-   InboxLensAI should learn from user feedback only within the
+    permissions and privacy settings provided by the user.
+-   When the AI is uncertain, it should say so instead of presenting a
+    guess as a fact.
+
+OPTIONAL PRIORITY SCORE
+
+A numerical score may be used internally to help organize results, but
+it should not create a false impression of perfect accuracy.
+
+Possible factors include: - Urgency - Deadline proximity - Consequences
+of delay - Required action - User relevance - Sender relationship -
+Conversation context
+
+The weights and thresholds should be tested and adjusted. They should
+not be treated as universal rules.
+
+======================================================================
+10. “WHY THIS EMAIL MATTERS”
+======================================================================
+
+This should be one of InboxLensAI’s defining features.
+
+For every email assigned a meaningful priority, the platform should
+explain why it received that priority.
+
+Example:
+
+EMAIL: Subject: Production server outage
+
+FROM: Operations Team
+
+PRIORITY: CRITICAL
+
+AI SUMMARY: The production server is currently unavailable, affecting
+users. The operations team is requesting immediate investigation and an
+update.
+
+WHY THIS EMAIL MATTERS: - The issue is affecting a live service. - Users
+may be unable to access the product. - The sender is requesting
+immediate action. - Delayed response could increase the impact.
+
+ACTION REQUIRED: Investigate the outage and update the operations team.
+
+DETECTED DEADLINE: Immediate attention requested. No exact clock-time
+deadline was stated.
+
+The explanation should be grounded in the actual email. InboxLensAI must
+not invent consequences, deadlines, or requests that are not supported
+by the message or available context.
+
+======================================================================
+11. EMAIL SUMMARIZATION
+======================================================================
+
+Users should not have to read every long email from beginning to end
+just to understand its main point.
+
+InboxLensAI can provide concise summaries that answer:
+
+-   What is this email about?
+-   What happened?
+-   What does the sender want?
+-   What information is important?
+-   What needs to happen next?
+-   Is there a deadline?
+-   Is a reply required?
+
+Example:
+
+ORIGINAL MESSAGE: A long email containing a project update, a list of
+blockers, a request for approval, and a proposed delivery date.
+
+AI SUMMARY: The project is progressing, but the design team is waiting
+for approval before development can continue. The sender requests
+approval by Friday to avoid delaying the delivery schedule.
+
+KEY POINTS: - Design work is complete. - Development is waiting for
+approval. - Approval is requested by Friday. - A delayed decision may
+affect delivery.
+
+The user should always be able to open and read the original email.
+
+======================================================================
+12. CONVERSATION AND THREAD INTELLIGENCE
+======================================================================
+
+An email thread may contain many messages from different people. The
+important information may be spread across the conversation.
+
+InboxLensAI should summarize the thread as a whole.
+
+Possible thread insights: - Main topic of the conversation. - Important
+decisions already made. - Questions that remain unanswered. - People who
+are waiting for a response. - Documents or information promised. -
+Deadlines mentioned. - Latest status. - Next action required.
+
+Example:
+
+THREAD STATUS: Waiting for user’s approval.
+
+THREAD SUMMARY: The design team shared the final proposal. The project
+manager reviewed it and requested approval before development begins. No
+approval has been recorded in the conversation yet.
+
+NEXT ACTION: Review the proposal and respond with approval or feedback.
+
+InboxLensAI should update this summary when new replies arrive.
+
+======================================================================
+13. DEADLINE AND ACTION EXTRACTION
+======================================================================
+
+InboxLensAI should detect tasks and deadlines mentioned in emails.
+
+Examples: - “Please submit the report by Thursday.” - “Can you approve
+the attached document today?” - “The meeting is scheduled for 3 PM
+tomorrow.” - “Please share the final presentation before Monday.” - “We
+are waiting for your confirmation.”
+
+For each detected action, the platform can display:
+
+-   Action description
+-   Related email or conversation
+-   Person who requested it
+-   Deadline, if clearly stated
+-   Current status
+-   Suggested next step
+
+Possible statuses: - To do - In progress - Waiting for someone else -
+Completed - Overdue - Needs clarification
+
+InboxLensAI should distinguish between a task explicitly assigned to the
+user and a task merely mentioned in an email.
+
+The user should be able to confirm, edit, dismiss, or mark extracted
+actions as complete.
+
+======================================================================
+14. AI EMAIL REPLY AND COMPOSITION
+======================================================================
+
+InboxLensAI should help users write emails without forcing them to leave
+the platform.
+
+A. CONTEXTUAL REPLY DRAFTS
+
+When the user opens an email, InboxLensAI can prepare a reply based
+on: - The original message. - The conversation history. - The sender’s
+request. - Relevant information supplied by the user. - The selected
+tone and purpose.
+
+B. NEW EMAIL COMPOSITION
+
+Users can create a new email from inside InboxLensAI by entering: -
+Recipient - Subject - Main message or intention - Optional attachments -
+Preferred tone
+
+The AI can help turn a short instruction into a complete, professional
+email draft.
+
+C. TONE OPTIONS
+
+Potential tone choices: - Professional - Formal - Friendly - Concise -
+Diplomatic - Persuasive - Apologetic - Urgent - Appreciative
+
+D. EDIT BEFORE SENDING
+
+Users must be able to: - Review the generated draft. - Edit the subject
+and message. - Change the tone. - Regenerate the draft. - Discard the
+draft. - Save it as a draft. - Send it after approval.
+
+E. SEND FROM InboxLensAI
+
+When the user sends a message, InboxLensAI uses the connected email
+account and its authorized sending capability.
+
+The recipient receives a normal email from the user’s connected email
+address. The message should be associated with the correct conversation
+when it is a reply.
+
+The interface should clearly display the sending account and recipient
+before sending.
+
+InboxLensAI should never silently send a high-impact or sensitive
+message without the user’s approval. Automatic sending, if ever
+introduced for limited routine cases, should be an explicit opt-in
+feature with clear rules and controls.
+
+======================================================================
+15. FOLLOW-UP MANAGEMENT
+======================================================================
+
+Many email conversations remain unfinished because someone is waiting
+for a response or a promised action.
+
+InboxLensAI can identify follow-up situations such as:
+
+-   The user has not replied to a message that requires a response.
+-   Someone promised to share a document.
+-   An approval is still pending.
+-   A client is waiting for an update.
+-   A question remains unanswered.
+-   A deadline is approaching.
+-   A conversation has had no response for a period selected by the
+    user.
+
+The platform can show:
+
+PENDING REPLIES Emails that appear to require a response from the user.
+
+WAITING FOR OTHERS Conversations where the user has already replied and
+is waiting for another person.
+
+UPCOMING DEADLINES Actions with approaching due dates.
+
+OVERDUE ITEMS Tasks or commitments whose deadlines have passed.
+
+FOLLOW-UP SUGGESTIONS Suggested messages that the user can review and
+send.
+
+The platform should not assume that silence always means a person has
+failed to respond. Follow-up suggestions should be contextual and
+dismissible.
+
+======================================================================
+16. DAILY EMAIL BRIEFING
+======================================================================
+
+InboxLensAI can provide a daily overview so users know what matters
+without manually reviewing every message.
+
+A daily briefing may include:
+
+1.  CRITICAL EMAILS Messages that appear to need immediate attention.
+
+2.  HIGH-PRIORITY EMAILS Important matters to handle soon.
+
+3.  PENDING REPLIES Messages where the user appears to owe a response.
+
+4.  UPCOMING DEADLINES Deadlines extracted from email conversations.
+
+5.  WAITING FOR OTHERS Conversations where someone else owes the next
+    response or action.
+
+6.  IMPORTANT UPDATES Relevant information that does not require an
+    immediate response.
+
+7.  DRAFTS READY FOR REVIEW AI-generated drafts waiting for the user’s
+    approval.
+
+Example briefing:
+
+GOOD MORNING
+
+You have 4 important items to review.
+
+-   1 Critical issue requiring attention.
+-   2 High-priority emails.
+-   1 reply that appears to be pending.
+-   2 deadlines approaching this week.
+-   3 conversations waiting for responses from others.
+
+The counts above are illustrative only.
+
+======================================================================
+17. DASHBOARD AND USER EXPERIENCE
+======================================================================
+
+The dashboard should make it easy to understand the user’s email
+situation at a glance.
+
+POSSIBLE DASHBOARD AREAS
+
+A. TOP NAVIGATION - InboxLensAI logo - Search - Notifications -
+Connected accounts - Profile and settings
+
+B. PRIORITY OVERVIEW - Critical - High - Medium - Low
+
+C. TODAY’S IMPORTANT EMAILS A focused list of the messages that deserve
+attention.
+
+D. PENDING ACTIONS Tasks, approvals, replies, and follow-ups.
+
+E. UPCOMING DEADLINES A compact list of extracted dates and commitments.
+
+F. DAILY BRIEFING A short summary of important email activity.
+
+G. UNIFIED INBOX All connected accounts, with account labels and useful
+filters.
+
+EMAIL DETAIL VIEW
+
+When a user opens an email, the detail view may show:
+
+-   Subject
+-   Sender
+-   Recipient
+-   Date and time
+-   Connected account
+-   Priority
+-   AI summary
+-   Why this email matters
+-   Detected intent
+-   Required action
+-   Deadline
+-   Thread summary
+-   Original email content
+-   Attachments
+-   Suggested reply
+-   Reply, forward, archive, and other permitted actions
+
+The design should be professional, clean, and suitable for workplace
+use. Information hierarchy is more important than decorative effects.
+
+======================================================================
+18. AI MODE AND FULL MAIL MODE
+======================================================================
+
+InboxLensAI can provide two complementary ways to use the product.
+
+A. AI MODE
+
+AI Mode focuses on intelligence and assistance.
+
+It emphasizes: - Priority inbox - Email summaries - Thread summaries -
+Deadline extraction - Action extraction - Daily briefing - Suggested
+replies - Follow-up insights - Explanations of why emails matter
+
+B. FULL MAIL MODE
+
+Full Mail Mode provides the broader email-management experience.
+
+It may include: - Read and search emails - Compose new messages -
+Reply - Reply all - Forward - Save drafts - Send messages - View
+attachments - Download attachments - Archive - Delete - Mark as read or
+unread - Manage labels or folders where supported - Manage connected
+accounts
+
+Users should be able to move between these experiences without losing
+context.
+
+======================================================================
+19. SECURITY, PRIVACY, AND USER CONTROL
+======================================================================
+
+Email accounts can contain highly sensitive personal and business
+information. Trust must be a core product requirement.
+
+InboxLensAI should follow these principles:
+
+A. CLEAR AUTHORIZATION Users should connect accounts through the
+provider’s approved authorization process.
+
+B. PERMISSION TRANSPARENCY Explain what information and actions NEURMAIL
+AI can access.
+
+C. LEAST-PRIVILEGE ACCESS Request only the permissions needed for the
+selected features.
+
+D. USER CONTROL Users should be able to disconnect an account and manage
+permissions.
+
+E. CONTROL OVER SENDING Users should review AI-generated messages before
+sending.
+
+F. ACCOUNT VISIBILITY Clearly show which connected account is being used
+for an action.
+
+G. DATA PROTECTION Email content, attachments, credentials, and tokens
+must be handled securely. Credentials and authorization tokens should
+never be exposed in the interface or stored carelessly.
+
+H. PRIVACY DISCLOSURE Users should understand how email content is
+processed, whether it is stored, how long it is retained, and whether it
+is used to improve AI systems.
+
+I. ERROR TRANSPARENCY If an email cannot be analyzed, an attachment
+cannot be opened, or an account connection fails, the platform should
+say so clearly.
+
+J. NO FALSE CERTAINTY AI-generated summaries, priorities, and extracted
+deadlines can be wrong. Users must be able to inspect the original email
+and correct the result.
+
+======================================================================
+20. ERROR HANDLING AND EDGE CASES
+======================================================================
+
+A reliable email platform must handle situations where automation is
+uncertain or an operation fails.
+
+Examples:
+
+-   The connected account expires or is disconnected.
+-   The provider temporarily becomes unavailable.
+-   The user does not have permission to send an email.
+-   A message cannot be loaded.
+-   An attachment is too large or unsupported.
+-   A thread contains conflicting information.
+-   A deadline is ambiguous.
+-   The AI cannot determine whether a reply is required.
+-   The same message appears in more than one connected account.
+-   The user tries to send without a recipient.
+-   A message fails to send.
+-   The user has already replied outside InboxLensAI.
+-   The provider does not support a requested action.
+
+The product should show clear status messages and avoid pretending that
+an action succeeded when it did not.
+
+For uncertain analysis, the platform can use labels such as: - Needs
+review - Deadline unclear - Possible action required - Summary
+unavailable - Unable to verify
+
+======================================================================
+21. DIFFERENTIATING FEATURES
+======================================================================
+
+InboxLensAI should stand out through the combination of unified email
+management and contextual intelligence.
+
+1.  UNIFIED MULTI-ACCOUNT INBOX Manage supported email accounts from one
+    workspace.
+
+2.  CONTEXT-AWARE PRIORITY Prioritize based on urgency, consequences,
+    user relevance, required actions, and conversation context.
+
+3.  WHY THIS EMAIL MATTERS Explain the reason behind an email’s
+    priority.
+
+4.  ACTION-ORIENTED SUMMARIES Do not merely shorten an email. Explain
+    what the user needs to know and what they may need to do.
+
+5.  THREAD INTELLIGENCE Understand decisions, unresolved questions, and
+    pending commitments across a conversation.
+
+6.  DEADLINE AND TASK EXTRACTION Turn relevant email requests into
+    visible actions and deadlines.
+
+7.  CONTEXTUAL REPLY GENERATION Prepare drafts based on the actual email
+    and conversation.
+
+8.  FOLLOW-UP TRACKING Help users identify conversations that may need
+    another response.
+
+9.  DAILY BRIEFING Show the most important email activity in one concise
+    overview.
+
+10. USER-CONTROLLED AUTOMATION Keep the user in charge of sending,
+    deleting, archiving, and other meaningful actions.
+
+======================================================================
+22. EXAMPLE SCENARIO
+======================================================================
+
+SCENARIO: A PROFESSIONAL WITH A VERY BUSY INBOX
+
+Imagine a professional who receives a large number of emails every day.
+The inbox contains project updates, client requests, meeting
+invitations, automated notifications, newsletters, approval requests,
+and urgent operational messages.
+
+Without InboxLensAI: - The user opens the inbox. - The user manually
+reviews messages. - Important messages may be buried. - Long
+conversations take time to understand. - Deadlines must be remembered
+manually. - Replies must be written one by one. - Follow-ups can be
+forgotten.
+
+With InboxLensAI: - The user connects their email account. - Incoming
+messages appear in one workspace. - AI analyzes and categorizes the
+messages. - Critical and high-priority items are highlighted. - Each
+important email includes a summary and reason for its priority. -
+Deadlines and required actions are extracted. - Reply drafts are
+prepared when useful. - The user reviews and sends messages from
+InboxLensAI. - New replies return to the same workspace. - The daily
+briefing shows what still needs attention.
+
+The example is illustrative. Any specific number of emails received or
+messages drafted should be treated as a scenario, not a verified
+industry average.
+
+======================================================================
+23. SAMPLE EMAIL ANALYSIS
+======================================================================
+
+SAMPLE 1: URGENT OPERATIONAL ISSUE
+
+Subject: Production server outage
+
+Sender: Operations Team
+
+Priority: Critical
+
+Summary: The production server is unavailable and users are experiencing
+disruption. The operations team requests immediate investigation.
+
+Action: Investigate the issue and provide an update.
+
+Why it matters: The issue affects a live service and may have immediate
+consequences.
+
+SAMPLE 2: PROJECT APPROVAL
+
+Subject: Approval required for project proposal
+
+Sender: Project Manager
+
+Priority: High
+
+Summary: The project manager has shared a proposal and is waiting for
+approval before the next stage can begin.
+
+Action: Review the proposal and respond.
+
+Deadline: Friday, if explicitly stated in the email.
+
+Why it matters: The next stage of work may be blocked until approval is
+received.
+
+SAMPLE 3: ROUTINE NEWSLETTER
+
+Subject: November product newsletter
+
+Sender: Product Updates
+
+Priority: Low
+
+Summary: A routine newsletter containing product announcements and
+general updates.
+
+Action: No immediate action required.
+
+Why it matters: It may contain useful information, but no urgent
+response or decision is requested.
+
+======================================================================
+24. POSSIBLE FUTURE EXTENSIONS
+======================================================================
+
+These are optional extensions, not requirements for the first working
+version.
+
+A. SMART CALENDAR CONNECTION Connect calendar information to identify
+meeting invitations, schedule conflicts, and relevant upcoming events.
+
+B. MEETING PREPARATION Summarize the email conversation related to an
+upcoming meeting and prepare a short briefing.
+
+C. ADVANCED ATTACHMENT INTELLIGENCE Extract relevant information from
+supported documents and identify important details.
+
+D. TEAM INBOXES Support shared team workflows and responsibility
+assignment.
+
+E. CUSTOM PRIORITY PREFERENCES Allow users to define important senders,
+projects, topics, and deadlines.
+
+F. ADVANCED SEARCH Allow natural-language searches such as: “Find the
+email where the client asked for the revised proposal.”
+
+G. SECURITY AND PHISHING SIGNALS Identify suspicious patterns and warn
+users when a message may be fraudulent. Warnings should be cautious and
+should not claim certainty without evidence.
+
+H. MULTILINGUAL EMAIL SUPPORT Summarize and draft messages across
+supported languages.
+
+I. VOICE-BASED EMAIL ASSISTANCE Allow users to ask for a summary or
+dictate a draft through voice.
+
+J. WORKFLOW AUTOMATION Support user-approved rules for repetitive tasks
+and follow-ups.
+
+======================================================================
+25. SUGGESTED FIRST VERSION
+======================================================================
+
+The first version should demonstrate the main product promise clearly
+rather than trying to implement every possible feature.
+
+RECOMMENDED CORE EXPERIENCE
+
+1.  A professional InboxLensAI dashboard.
+2.  Connect at least one supported email provider.
+3.  Display real or clearly identified demo emails.
+4.  Unified inbox experience.
+5.  AI-based email summaries.
+6.  Critical / High / Medium / Low priority classification.
+7.  “Why this email matters” explanation.
+8.  Detection of required actions and deadlines.
+9.  Contextual reply draft generation.
+10. Draft editing and user-approved sending, where provider permissions
+    and integration support it.
+11. Daily briefing.
+12. Basic pending-reply or follow-up view.
+
+If live provider integration is not available in a demonstration, use
+clearly labeled sample data. Do not present simulated emails or
+simulated sending as a live connection.
+
+The demonstration should show the complete user journey and make it
+obvious how the product reduces the effort required to manage email.
+
+======================================================================
+26. DEMONSTRATION FLOW FOR A HACKATHON
+======================================================================
+
+A clear demo can follow this sequence:
+
+1.  INTRODUCE THE PROBLEM Explain how important workplace communication
+    gets buried in a busy inbox.
+
+2.  INTRODUCE InboxLensAI Present it as a unified email workspace with
+    AI-powered understanding, prioritization, and assistance.
+
+3.  SHOW ACCOUNT CONNECTION Demonstrate the supported account connection
+    flow or clearly labeled demo mode.
+
+4.  SHOW THE UNIFIED INBOX Display messages from the connected account
+    or sample accounts.
+
+5.  SHOW PRIORITY CLASSIFICATION Demonstrate how a critical issue is
+    separated from routine updates.
+
+6.  OPEN AN IMPORTANT EMAIL Show the summary, detected intent, action,
+    deadline, and explanation.
+
+7.  SHOW THREAD INTELLIGENCE Demonstrate how the platform summarizes a
+    longer conversation.
+
+8.  GENERATE A REPLY Ask InboxLensAI to prepare a professional response.
+
+9.  EDIT AND REVIEW Show that the user remains in control of the
+    message.
+
+10. SEND OR SAVE THE DRAFT If live sending is supported, send through
+    the connected account with user approval. Otherwise, demonstrate a
+    clearly labeled draft simulation.
+
+11. SHOW THE DAILY BRIEFING Finish by showing how the user can
+    understand the important items and pending actions without manually
+    reviewing the entire inbox.
+
+DEMO MESSAGE: “InboxLensAI does not simply help you read emails faster.
+It helps you understand what matters, decide what needs action, and
+manage your email communication from one place.”
+
+======================================================================
+27. PRODUCT PRINCIPLES
+======================================================================
+
+InboxLensAI should follow these principles throughout its design:
+
+1.  CLARITY OVER COMPLEXITY Users should understand the purpose and
+    status of an email quickly.
+
+2.  CONTEXT OVER KEYWORDS Importance should be based on meaning and
+    context, not only matching words.
+
+3.  ACTION OVER JUST SUMMARIZATION The product should explain what the
+    user may need to do next.
+
+4.  USER CONTROL OVER AUTOMATION Users should approve meaningful
+    actions, especially sending messages.
+
+5.  TRANSPARENCY OVER FALSE CONFIDENCE The AI should explain its
+    reasoning and acknowledge uncertainty.
+
+6.  ONE WORKSPACE OVER ACCOUNT SWITCHING The user should be able to
+    manage supported accounts in one place.
+
+7.  ORIGINAL EMAIL ALWAYS AVAILABLE AI summaries should never replace
+    access to the original message.
+
+8.  PRIVACY BY DESIGN Email access and processing should be transparent
+    and permission-based.
+
+======================================================================
+28. SUCCESS MEASURES
+======================================================================
+
+Possible ways to evaluate whether InboxLensAI is useful:
+
+-   Time taken to identify critical emails.
+-   Time taken to understand long conversations.
+-   Percentage of detected deadlines that users confirm as correct.
+-   Accuracy of action-required detection.
+-   Quality and usefulness of generated reply drafts.
+-   Number of missed or forgotten follow-ups.
+-   User corrections to priority classifications.
+-   Time spent managing multiple accounts.
+-   User satisfaction with the daily briefing.
+
+These measures should be tested with real users and representative
+examples. The product should not claim productivity improvements without
+evidence.
+
+======================================================================
+29. FINAL PROJECT DESCRIPTION
+======================================================================
+
+InboxLensAI is an AI-powered unified email management platform that
+helps professionals take control of overwhelming email communication. It
+connects supported existing email accounts, brings messages into one
+workspace, and analyzes their content, intent, urgency, deadlines, and
+conversation context.
+
+Instead of presenting every email as another item in a chronological
+list, InboxLensAI helps users identify what matters. It categorizes
+messages by priority, summarizes long emails and threads, explains why a
+message deserves attention, extracts relevant actions and deadlines, and
+prepares contextual reply drafts.
+
+Users can read, compose, reply to, forward, and manage emails from
+inside InboxLensAI, subject to the permissions supported by their
+connected providers. Replies sent through the platform use the user’s
+connected email account, and incoming responses can return to the same
+workspace. The user remains in control of important actions and reviews
+AI-generated messages before sending.
+
+InboxLensAI is built around three pillars: UNDERSTAND, PRIORITIZE, and
+ASSIST. Its purpose is not to eliminate email or replace human judgment.
+Its purpose is to reduce information overload, prevent important
+communication from being overlooked, and help people spend less time
+managing their inbox and more time doing meaningful work.
+
+======================================================================
+30. ONE-LINE, SHORT, AND PITCH VERSIONS
+======================================================================
+
+ONE-LINE DESCRIPTION: InboxLensAI is an intelligent unified inbox that
+understands, prioritizes, and helps manage email communication across
+supported accounts.
+
+SHORT DESCRIPTION: InboxLensAI brings supported email accounts into one
+workspace and uses AI to summarize conversations, identify important
+messages, extract deadlines, prepare replies, and help users manage
+communication without constantly switching between email providers.
+
+PITCH VERSION: Every day, professionals receive emails that compete for
+their attention. The important ones can get buried, deadlines can be
+missed, and replying to every conversation takes valuable time. NEURMAIL
+AI changes how people manage email. It connects their existing accounts
+in one workspace, understands the context of each message, prioritizes
+what matters, explains why it matters, extracts actions and deadlines,
+and prepares contextual replies. Users can manage their email
+communication from InboxLensAI while staying in control of what gets
+sent. InboxLensAI: Never Miss What Matters.
+
+======================================================================
+END OF DOCUMENT
+======================================================================
